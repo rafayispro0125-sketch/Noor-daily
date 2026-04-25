@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#07101f" />
+      <stop offset="100%" stop-color="#02030a" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="40%" cy="25%" r="25%">
+      <stop offset="0%" stop-color="#f7f2df" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#f7f2df" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)" />
+  <circle cx="630" cy="210" r="108" fill="#f7f2df" />
+  <circle cx="675" cy="205" r="90" fill="#07101f" />
+  <circle cx="630" cy="210" r="200" fill="url(#moonGlow)" />
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="150" cy="110" r="2.5" />
+    <circle cx="290" cy="180" r="1.8" />
+    <circle cx="430" cy="70" r="2.2" />
+    <circle cx="560" cy="140" r="1.6" />
+    <circle cx="1090" cy="90" r="2.4" />
+    <circle cx="1280" cy="160" r="1.7" />
+    <circle cx="1420" cy="120" r="2.1" />
+    <circle cx="1180" cy="220" r="1.9" />
+    <circle cx="940" cy="70" r="1.4" />
+  </g>
+  <path d="M0 810 H1600 V740 C1530 740 1490 640 1370 640 C1250 640 1210 740 1090 740 C970 740 930 640 810 640 C690 640 650 740 530 740 C410 740 370 640 250 640 C130 640 90 740 0 740 Z" fill="#061028" />
+  <ellipse cx="500" cy="700" rx="92" ry="42" fill="#0b1932" />
+  <ellipse cx="900" cy="690" rx="118" ry="52" fill="#0b1932" />
+  <rect x="720" y="620" width="14" height="95" rx="7" fill="#08152d" />
+  <rect x="1170" y="610" width="14" height="105" rx="7" fill="#08152d" />
+  <rect x="280" y="660" width="16" height="70" rx="7" fill="#08152d" />
+</svg>
